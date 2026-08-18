@@ -1,0 +1,462 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		020000000000000000000001 /* XcodeTaskLauncherApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 010000000000000000000001 /* XcodeTaskLauncherApp.swift */; };
+		020000000000000000000002 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 010000000000000000000002 /* Models.swift */; };
+		020000000000000000000003 /* LauncherError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 010000000000000000000003 /* LauncherError.swift */; };
+		020000000000000000000004 /* Protocols.swift in Sources */ = {isa = PBXBuildFile; fileRef = 010000000000000000000004 /* Protocols.swift */; };
+		020000000000000000000005 /* JSONTaskRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 010000000000000000000005 /* JSONTaskRepository.swift */; };
+		020000000000000000000006 /* SecurityScopedBookmarkStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 010000000000000000000006 /* SecurityScopedBookmarkStore.swift */; };
+		020000000000000000000007 /* FileSystemProjectDiscovery.swift in Sources */ = {isa = PBXBuildFile; fileRef = 010000000000000000000007 /* FileSystemProjectDiscovery.swift */; };
+		020000000000000000000008 /* WorkspaceServices.swift in Sources */ = {isa = PBXBuildFile; fileRef = 010000000000000000000008 /* WorkspaceServices.swift */; };
+		020000000000000000000009 /* OpenTaskInXcode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 010000000000000000000009 /* OpenTaskInXcode.swift */; };
+		02000000000000000000000A /* AppEnvironment.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01000000000000000000000A /* AppEnvironment.swift */; };
+		02000000000000000000000B /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01000000000000000000000B /* AppModel.swift */; };
+		02000000000000000000000C /* TaskEditorModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01000000000000000000000C /* TaskEditorModel.swift */; };
+		02000000000000000000000D /* MainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01000000000000000000000D /* MainView.swift */; };
+		02000000000000000000000E /* TaskEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01000000000000000000000E /* TaskEditorView.swift */; };
+		02000000000000000000000F /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01000000000000000000000F /* SettingsView.swift */; };
+		020000000000000000000010 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 010000000000000000000010 /* Assets.xcassets */; };
+		020000000000000000000011 /* DomainTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 010000000000000000000012 /* DomainTests.swift */; };
+		020000000000000000000012 /* ProjectDiscoveryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 010000000000000000000013 /* ProjectDiscoveryTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		040000000000000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 070000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 060000000000000000000001;
+			remoteInfo = XcodeTaskLauncher;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		010000000000000000000001 /* XcodeTaskLauncherApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XcodeTaskLauncherApp.swift; sourceTree = "<group>"; };
+		010000000000000000000002 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		010000000000000000000003 /* LauncherError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LauncherError.swift; sourceTree = "<group>"; };
+		010000000000000000000004 /* Protocols.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Protocols.swift; sourceTree = "<group>"; };
+		010000000000000000000005 /* JSONTaskRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JSONTaskRepository.swift; sourceTree = "<group>"; };
+		010000000000000000000006 /* SecurityScopedBookmarkStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SecurityScopedBookmarkStore.swift; sourceTree = "<group>"; };
+		010000000000000000000007 /* FileSystemProjectDiscovery.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileSystemProjectDiscovery.swift; sourceTree = "<group>"; };
+		010000000000000000000008 /* WorkspaceServices.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkspaceServices.swift; sourceTree = "<group>"; };
+		010000000000000000000009 /* OpenTaskInXcode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenTaskInXcode.swift; sourceTree = "<group>"; };
+		01000000000000000000000A /* AppEnvironment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppEnvironment.swift; sourceTree = "<group>"; };
+		01000000000000000000000B /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		01000000000000000000000C /* TaskEditorModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskEditorModel.swift; sourceTree = "<group>"; };
+		01000000000000000000000D /* MainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainView.swift; sourceTree = "<group>"; };
+		01000000000000000000000E /* TaskEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskEditorView.swift; sourceTree = "<group>"; };
+		01000000000000000000000F /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		010000000000000000000010 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		010000000000000000000011 /* XcodeTaskLauncher.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = XcodeTaskLauncher.entitlements; sourceTree = "<group>"; };
+		010000000000000000000012 /* DomainTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DomainTests.swift; sourceTree = "<group>"; };
+		010000000000000000000013 /* ProjectDiscoveryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectDiscoveryTests.swift; sourceTree = "<group>"; };
+		010000000000000000000014 /* XcodeTaskLauncher.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = XcodeTaskLauncher.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		010000000000000000000015 /* XcodeTaskLauncherTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = XcodeTaskLauncherTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		050000000000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		050000000000000000000002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		030000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				030000000000000000000002 /* XcodeTaskLauncher */,
+				030000000000000000000009 /* XcodeTaskLauncherTests */,
+				03000000000000000000000A /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		030000000000000000000002 /* XcodeTaskLauncher */ = {
+			isa = PBXGroup;
+			children = (
+				030000000000000000000003 /* App */,
+				030000000000000000000004 /* Domain */,
+				030000000000000000000005 /* Application */,
+				030000000000000000000006 /* Infrastructure */,
+				030000000000000000000007 /* Presentation */,
+				030000000000000000000008 /* Resources */,
+				010000000000000000000011 /* XcodeTaskLauncher.entitlements */,
+			);
+			path = XcodeTaskLauncher;
+			sourceTree = "<group>";
+		};
+		030000000000000000000003 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				010000000000000000000001 /* XcodeTaskLauncherApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		030000000000000000000004 /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				010000000000000000000002 /* Models.swift */,
+				010000000000000000000003 /* LauncherError.swift */,
+				010000000000000000000004 /* Protocols.swift */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		030000000000000000000005 /* Application */ = {
+			isa = PBXGroup;
+			children = (
+				010000000000000000000009 /* OpenTaskInXcode.swift */,
+				01000000000000000000000A /* AppEnvironment.swift */,
+				01000000000000000000000B /* AppModel.swift */,
+				01000000000000000000000C /* TaskEditorModel.swift */,
+			);
+			path = Application;
+			sourceTree = "<group>";
+		};
+		030000000000000000000006 /* Infrastructure */ = {
+			isa = PBXGroup;
+			children = (
+				010000000000000000000005 /* JSONTaskRepository.swift */,
+				010000000000000000000006 /* SecurityScopedBookmarkStore.swift */,
+				010000000000000000000007 /* FileSystemProjectDiscovery.swift */,
+				010000000000000000000008 /* WorkspaceServices.swift */,
+			);
+			path = Infrastructure;
+			sourceTree = "<group>";
+		};
+		030000000000000000000007 /* Presentation */ = {
+			isa = PBXGroup;
+			children = (
+				01000000000000000000000D /* MainView.swift */,
+				01000000000000000000000E /* TaskEditorView.swift */,
+				01000000000000000000000F /* SettingsView.swift */,
+			);
+			path = Presentation;
+			sourceTree = "<group>";
+		};
+		030000000000000000000008 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				010000000000000000000010 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		030000000000000000000009 /* XcodeTaskLauncherTests */ = {
+			isa = PBXGroup;
+			children = (
+				010000000000000000000012 /* DomainTests.swift */,
+				010000000000000000000013 /* ProjectDiscoveryTests.swift */,
+			);
+			path = XcodeTaskLauncherTests;
+			sourceTree = "<group>";
+		};
+		03000000000000000000000A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				010000000000000000000014 /* XcodeTaskLauncher.app */,
+				010000000000000000000015 /* XcodeTaskLauncherTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		060000000000000000000001 /* XcodeTaskLauncher */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0E0000000000000000000001 /* Build configuration list for PBXNativeTarget "XcodeTaskLauncher" */;
+			buildPhases = (
+				0A0000000000000000000001 /* Sources */,
+				050000000000000000000001 /* Frameworks */,
+				0B0000000000000000000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = XcodeTaskLauncher;
+			productName = XcodeTaskLauncher;
+			productReference = 010000000000000000000014 /* XcodeTaskLauncher.app */;
+			productType = "com.apple.product-type.application";
+		};
+		060000000000000000000002 /* XcodeTaskLauncherTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0E0000000000000000000002 /* Build configuration list for PBXNativeTarget "XcodeTaskLauncherTests" */;
+			buildPhases = (
+				0A0000000000000000000002 /* Sources */,
+				050000000000000000000002 /* Frameworks */,
+				0B0000000000000000000002 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				0C0000000000000000000001 /* PBXTargetDependency */,
+			);
+			name = XcodeTaskLauncherTests;
+			productName = XcodeTaskLauncherTests;
+			productReference = 010000000000000000000015 /* XcodeTaskLauncherTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		070000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2650;
+				LastUpgradeCheck = 2650;
+				TargetAttributes = {
+					060000000000000000000001 = {
+						CreatedOnToolsVersion = 26.5;
+					};
+					060000000000000000000002 = {
+						CreatedOnToolsVersion = 26.5;
+						TestTargetID = 060000000000000000000001;
+					};
+				};
+			};
+			buildConfigurationList = 0E0000000000000000000003 /* Build configuration list for PBXProject "XcodeTaskLauncher" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = "zh-Hans";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+				"zh-Hans",
+			);
+			mainGroup = 030000000000000000000001;
+			productRefGroup = 03000000000000000000000A /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				060000000000000000000001 /* XcodeTaskLauncher */,
+				060000000000000000000002 /* XcodeTaskLauncherTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		0B0000000000000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				020000000000000000000010 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0B0000000000000000000002 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0A0000000000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				020000000000000000000001 /* XcodeTaskLauncherApp.swift in Sources */,
+				020000000000000000000002 /* Models.swift in Sources */,
+				020000000000000000000003 /* LauncherError.swift in Sources */,
+				020000000000000000000004 /* Protocols.swift in Sources */,
+				020000000000000000000005 /* JSONTaskRepository.swift in Sources */,
+				020000000000000000000006 /* SecurityScopedBookmarkStore.swift in Sources */,
+				020000000000000000000007 /* FileSystemProjectDiscovery.swift in Sources */,
+				020000000000000000000008 /* WorkspaceServices.swift in Sources */,
+				020000000000000000000009 /* OpenTaskInXcode.swift in Sources */,
+				02000000000000000000000A /* AppEnvironment.swift in Sources */,
+				02000000000000000000000B /* AppModel.swift in Sources */,
+				02000000000000000000000C /* TaskEditorModel.swift in Sources */,
+				02000000000000000000000D /* MainView.swift in Sources */,
+				02000000000000000000000E /* TaskEditorView.swift in Sources */,
+				02000000000000000000000F /* SettingsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0A0000000000000000000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				020000000000000000000011 /* DomainTests.swift in Sources */,
+				020000000000000000000012 /* ProjectDiscoveryTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		0C0000000000000000000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 060000000000000000000001 /* XcodeTaskLauncher */;
+			targetProxy = 040000000000000000000001 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0D0000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+			};
+			name = Debug;
+		};
+		0D0000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+			};
+			name = Release;
+		};
+		0D0000000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = XcodeTaskLauncher/XcodeTaskLauncher.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Xcode 项目启动器";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.local.XcodeTaskLauncher;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		0D0000000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = XcodeTaskLauncher/XcodeTaskLauncher.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Xcode 项目启动器";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.local.XcodeTaskLauncher;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		0D0000000000000000000005 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks @loader_path/../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.local.XcodeTaskLauncherTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 6.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/XcodeTaskLauncher.app/Contents/MacOS/XcodeTaskLauncher";
+			};
+			name = Debug;
+		};
+		0D0000000000000000000006 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks @loader_path/../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.local.XcodeTaskLauncherTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 6.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/XcodeTaskLauncher.app/Contents/MacOS/XcodeTaskLauncher";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0E0000000000000000000001 /* Build configuration list for PBXNativeTarget "XcodeTaskLauncher" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0D0000000000000000000003 /* Debug */,
+				0D0000000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		0E0000000000000000000002 /* Build configuration list for PBXNativeTarget "XcodeTaskLauncherTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0D0000000000000000000005 /* Debug */,
+				0D0000000000000000000006 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		0E0000000000000000000003 /* Build configuration list for PBXProject "XcodeTaskLauncher" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0D0000000000000000000001 /* Debug */,
+				0D0000000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 070000000000000000000001 /* Project object */;
+}
